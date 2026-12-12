@@ -1,0 +1,15 @@
+{
+  "name": "FocusFlow AI",
+  "short_name": "FocusFlow",
+  "description": "長篇教學影片 AI 學習輔助與知識檢索系統",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "lang": "zh-TW",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
